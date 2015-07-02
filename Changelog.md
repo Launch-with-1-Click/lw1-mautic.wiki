@@ -1,3 +1,8 @@
+## 2, Jul 2015
+
+- Mautic 1.1.2
+
+
 ## 22, May 2015
 
 Initial Release
