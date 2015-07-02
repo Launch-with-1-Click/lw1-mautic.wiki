@@ -1,6 +1,6 @@
 ## Mautic
 
-Mautic v1.0.5 for AMI.
+Mautic v1.1.2 for AMI.
 
 ## Platform
 
@@ -43,3 +43,15 @@ If you want to use your certificates, please replace like below steps.
     - SSLCertificateKeyFile
     - SSLCertificateChainFile(optional)
 1. restart httpd by `service httpd restart`
+
+### How to upgrade to latest version?
+
+You can upgrade Mautic to latest version by CLI.
+
+[Update Mautic manually - Mautic Community](https://www.mautic.org/community/index.php/292-update-mautic-manually/p1#p1153)
+
+1. Please log in your instance via SSH. (user=ec2-user)
+2. Change role to root. `sudo -s`
+3. Change current directory to /var/www/html. `cd /var/www/html`
+4. Detect latest version. `sudo -u apache php ./app/console mautic:update:find -e prod`
+6. Upgrade to latest version. `sudo -u apache php ./app/console mautic:update:apply -e prod`
