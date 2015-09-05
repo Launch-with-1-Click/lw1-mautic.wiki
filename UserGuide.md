@@ -1,6 +1,6 @@
 ## Mautic
 
-Mautic v1.1.2 for AMI.
+Mautic v1.2.0 for AMI.
 
 ## Platform
 
