@@ -1,6 +1,7 @@
 ## 5, Sep 2015
 
 - Mautic 1.2.0
+- add module php-imap
 
 ## 2, Jul 2015
 
