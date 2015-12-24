@@ -1,3 +1,8 @@
+## 24, Dec 2015
+
+- Amazon Linux 2015.09.1
+- Mautic 1.2.3
+
 ## 5, Sep 2015
 
 - Mautic 1.2.0
