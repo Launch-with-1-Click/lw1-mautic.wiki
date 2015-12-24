@@ -1,13 +1,13 @@
 ## Mautic
 
-Mautic v1.2.0 for AMI.
+Mautic v1.2.3 for AMI.
 
 ## Platform
 
 - Amazon Linux 2015.03.0
 - httpd 2.4.x
 - php 5.6.x
-- mysql 5.5.x
+- mysql 5.6.x
 
 ## Log in via Web
 
