@@ -2,7 +2,7 @@
 
 - Amazon Linux 2015.09.1
 - Mautic 1.2.3
-    - Mysql-Server5.6
+    - MySQL-Server5.6
 
 ## 5, Sep 2015
 
