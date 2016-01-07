@@ -30,7 +30,48 @@ service mysqld (start|stop|status)
 
 MySQL Admin Login: root / YOUR_INSTANCE_ID
 
-## Administration
+## Configuration example
+
+### Setup mail with SES
+
+#### Requirements
+
+- available email address.
+-- e.g. marketing@yourcompany.com
+
+#### Step
+
+##### Verify sender address
+
+Must use `us-east-1` region.
+
+1. Open SES Dashboard.
+2. Switch TAB to `Email Address`.
+3. Click `Verify a New Email Address` and fill address.
+4. Retrieve mail which was sent from AWS.
+
+This opration is need by all sender addresses(Mautic user).
+
+
+##### Create SMTP Setting
+
+1. Open SES Dashboard.
+2. Switch TAB to `SMTP Settings`.
+3. Click `Create My SMTP Credentials`. This operation creates new IAM user.
+4. Save User SMTP Security Credentials.
+
+#### Mautic Setup
+
+1. Open Configuration and choose `Email Settings` by admin user.
+2. Fill fields below.
+    - Name to send mail as: Sender Name.
+    - E-mail address to send mail from: Verified sender address by SES.
+    - Service to send mail through: Amazon SES
+    - Username for the selected mail service: SES SMTP Username
+    - Password for the selected mail service: SES SMTP Password
+
+
+## FAQ
 
 ### How to use signed certificates ?
 
