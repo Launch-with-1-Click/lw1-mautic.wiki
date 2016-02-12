@@ -11,6 +11,21 @@ Mautic for AMI.
 
 ## Log in via Web
 
+### (Newer than 1.2.4)
+
+First, visit by browser.
+
+- https://${public_hostname}
+
+Please fill box with your instnace_id and push `Next Step` to unlock.
+
+![](./_images/Installation.jpg)
+
+After unlock, you can log in by `user: admin` `password: mautic`.
+
+
+### (Before 1.2.3)
+
 - https://${public_hostname}
     - Administrator Login: admin / YOUR_INSTANCE_ID  
 
