@@ -1,4 +1,9 @@
-## 12, Fev 2016
+## 2, Mar 2016
+
+- Amazon Linux 2015.09.2
+- Mautic 1.3.0
+
+## 12, Feb 2016
 
 - Mautic 1.2.4
 - Change Installation to amiage installer.
