@@ -4,7 +4,7 @@ Mautic for AMI.
 
 ## Platform
 
-- Amazon Linux 2015.09.1
+- Amazon Linux 2015.09.2
 - httpd 2.4.x
 - php 5.6.x
 - mysql 5.6.x
