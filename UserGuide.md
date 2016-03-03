@@ -85,6 +85,21 @@ This opration is need by all sender addresses(Mautic user).
     - Username for the selected mail service: SES SMTP Username
     - Password for the selected mail service: SES SMTP Password
 
+### Use RDS as Backend Database.
+
+1. Modify `/var/www/html/app/config/local.php` with RDS connection string.
+2. cd to `/var/www/html/` and run commands to setup DB following.
+
+```
+$ sudo -u apache /usr/bin/php app/console doctrine:database:create --env=prod --no-interaction
+$ sudo -u apache /usr/bin/php app/console doctrine:migrations:status --env=prod --no-interaction
+$ sudo -u apache /usr/bin/php app/console doctrine:schema:create --env=prod --no-interaction
+$ sudo -u apache /usr/bin/php app/console doctrine:migrations:migrate --env=prod --no-interaction
+$ sudo -u apache /usr/bin/php app/console doctrine:fixtures:load --env=prod --fixtures=app/bundles/InstallBundle/InstallFixtures/ --no-interaction
+```
+
+Or, use mysqldump and import to replace if you have to migrate your data.
+
 
 ## FAQ
 
