@@ -117,6 +117,12 @@ If you want to use your certificates, please replace like below steps.
 
 ### How to upgrade to latest version?
 
+#### GUI
+
+Log in Mautic as Administrator. You can see upgrade announce if exist newer version.
+
+#### CLI 
+
 You can upgrade Mautic to latest version by CLI.
 
 [Update Mautic manually - Mautic Community](https://www.mautic.org/community/index.php/292-update-mautic-manually/p1#p1153)
