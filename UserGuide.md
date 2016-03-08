@@ -136,3 +136,12 @@ You can upgrade Mautic to latest version by CLI.
     - `sudo -u apache php ./app/console mautic:update:find -e prod`
 6. Upgrade to latest version.
     - `sudo -u apache php ./app/console mautic:update:apply -e prod`
+
+### There is a problem site in Mautic after upgrade
+
+Probably, due to old cache. Please clear cache by below command.
+
+```
+cd /var/www/html
+sudo -u apache php app/console cache:clear --env=prod
+```
