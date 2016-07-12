@@ -1,3 +1,8 @@
+## 12, Jul 2016
+
+- Renew Cron jobs  https://www.mautic.org/resources/cron-job-update-mautic-2-0/
+- increase upload limit size
+
 ## 6, Jul 2016
 
 - Mautic 2.0.0
