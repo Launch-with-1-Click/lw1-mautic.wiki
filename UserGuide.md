@@ -145,3 +145,9 @@ Probably, due to old cache. Please clear cache by below command.
 cd /var/www/html
 sudo -u apache php app/console cache:clear --env=prod
 ```
+
+## Social Monitoring Doesn't work?
+
+You should setup Twitter integration. 
+
+`[Settings] => [Plugins] => [Install/Upgrade Plugins] => [Twitter]`
