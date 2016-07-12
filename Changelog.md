@@ -1,14 +1,14 @@
-## 12, Jul 2016
+## 12, Jul 2016 (2.0.0-2)
 
 - Renew Cron jobs  https://www.mautic.org/resources/cron-job-update-mautic-2-0/
 - increase upload limit size
 
-## 6, Jul 2016
+## 6, Jul 2016 (2.0.0-1)
 
 - Mautic 2.0.0
 - Amazon Linux 2016.03.3
 
-## 10, May 2016
+## 10, May 2016 (1.4.0-1)
 
 - Mautic 1.4.0
 
