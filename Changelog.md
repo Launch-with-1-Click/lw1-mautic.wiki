@@ -1,7 +1,7 @@
 ## 12, Jul 2016 (2.0.0-2)
 
 - Renew Cron jobs  https://www.mautic.org/resources/cron-job-update-mautic-2-0/
-- increase upload limit size
+- increase asset upload limit size to 256M by default.
 
 ## 6, Jul 2016 (2.0.0-1)
 
