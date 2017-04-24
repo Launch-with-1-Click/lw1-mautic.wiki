@@ -1,6 +1,6 @@
 ## 24, Apr 2017
 
-- Mautic 2.7.1
+- Mautic 2.6.1
 - Amazon Linux 2017.03.0
 
 ## 12, Jul 2016 (2.0.0-2)
