@@ -1,3 +1,8 @@
+## 24, Apr 2017
+
+- Mautic 2.7.1
+- Amazon Linux 2017.03.0
+
 ## 12, Jul 2016 (2.0.0-2)
 
 - Renew Cron jobs  https://www.mautic.org/resources/cron-job-update-mautic-2-0/
